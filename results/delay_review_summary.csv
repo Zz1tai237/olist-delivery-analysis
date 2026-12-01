@@ -1,0 +1,3 @@
+﻿is_late,valid_orders,reviewed_orders,low_review_orders,review_coverage_pct,low_review_rate_pct
+False,89936,89443,8289,99.45183241416117,9.267354628087162
+True,6534,6381,3983,97.65840220385675,62.419683435198245
