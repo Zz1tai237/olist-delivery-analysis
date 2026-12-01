@@ -1,0 +1,7 @@
+/olist_*.csv
+/olist.db*
+/outputs/
+*.pbix
+__pycache__/
+.venv/
+.env
