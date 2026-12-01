@@ -2,6 +2,12 @@
 
 使用 SQL、Python（Pandas）和 Power BI 分析巴西电商订单。项目关注三个问题：履约何时、何地出现异常，超时与低评是否同时出现，以及哪些订单群体值得优先排查。
 
+## Power BI 履约看板
+
+![Power BI 订单履约概览。上方为四张对齐的 KPI 卡片，月度折线标出 2018 年 3 月的 18.96% 峰值。](results/power-bi-dashboard.png)
+
+截图为客户州选中「所有」时的总览。趋势图按下单月份展示 2017 年 2 月至 2018 年 7 月。 [查看 PDF 项目报告](results/olist-project-report.pdf)
+
 ## 主要结果
 
 | 指标 | 结果 | 样本说明 |
@@ -15,9 +21,7 @@
 2. **州内超时率上升解释了 2 月到 3 月的大部分算术变化。** 整体上升 4.84 个百分点。州内超时率变化贡献 +5.27 个百分点，订单地区结构变化贡献 −0.43 个百分点。MG 和 SP 的贡献居前，可优先排查。MG 的超时率从 8.35%（66 / 790）升到 20.44%（175 / 856）。
 3. **超时订单的低评率更高，差距对样本筛选敏感。** 在有效履约且有评分的订单中，超时组和未超时组的低评率分别为 62.42% 和 9.27%，相差 53.15 个百分点。仅保留记录中评价回答时间晚于送达时间的订单后，两组差距为 10.19 个百分点，超时组只保留约 30% 的原有评分样本。该比较描述观察到的关联，因果效应无法由此识别。
 
-![有效履约订单月度超时率](results/monthly_late_rate.png)
-
-[月度订单量](results/monthly_order_volume.png) · [核心指标](results/metrics_summary.csv) · [州级变化拆解](results/state_change_decomposition.csv) · [低评对比](results/delay_review_summary.csv) · [限定回答时间后的低评对比](results/delay_review_after_delivery.csv)
+[月度超时率](results/monthly_late_rate.png) · [月度订单量](results/monthly_order_volume.png) · [核心指标](results/metrics_summary.csv) · [州级变化拆解](results/state_change_decomposition.csv) · [低评对比](results/delay_review_summary.csv) · [限定回答时间后的低评对比](results/delay_review_after_delivery.csv)
 
 ## 分析流程与个人贡献
 
